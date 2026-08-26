@@ -1,0 +1,33 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Datasets and Local Directories
+data/
+
+# Model Weight Files (PyTorch models)
+*.pth
+*.pt
+feedback_data.pt
+mnist_model.pth
+
+# Personal / Generated media files (drawings, test samples)
+digit.png
+*.png
+*.jpg
+*.jpeg
+
+# OS files
+.DS_Store
+Thumbs.db
